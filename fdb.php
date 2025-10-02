@@ -55,7 +55,7 @@
 
 
 
-namespace core\FDB;
+namespace FDB;
 
 use \PDO;
 use \PDOException;
